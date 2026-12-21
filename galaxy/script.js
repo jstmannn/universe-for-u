@@ -610,10 +610,10 @@ planet.position.set(0, 0, 0);
 scene.add(planet);
 
 const ringTexts = [
-  'SONIA',
-  "AKWILA",
+  'adee',
+  "AURELIA",
   "👸🏻✨",
-  "17-03-2007",
+  "16-12-2026",
   ...(window.dataCCD && window.dataCCD.data.ringTexts ? window.dataCCD.data.ringTexts : [])
 ];
 
